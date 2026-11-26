@@ -1,0 +1,207 @@
+/* ==========================================================================
+   Fristwerk – Grundstyles
+   ========================================================================== */
+
+/* ---------- Variablen ---------- */
+:root {
+  /* Farben */
+  --color-primary: #0B4F6C;      /* Navy, Primärfarbe */
+  --color-text: #1A2B33;
+  --color-bg: #F7F9FA;
+  --color-surface: #FFFFFF;
+  --color-accent: #E8590C;       /* Orange – NUR dekorativ, nicht für Text */
+  --color-accent-text: #B4410A;  /* Orange für Schrift/Badges (Kontrast ≥ 4,5:1) */
+  --color-on-primary: #FFFFFF;
+  --color-focus: #0B4F6C;
+
+  /* Schrift (Atkinson Hyperlegible wird in Schritt 2 lokal eingebunden) */
+  --font-base: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-size-base: 1.125rem;    /* 18 px */
+  --line-height-base: 1.6;
+
+  /* Abstände und Layout */
+  --space-xs: 0.25rem;
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+  --space-l: 2rem;
+  --space-xl: 4rem;
+  --max-width: 72rem;
+  --radius: 0.5rem;
+}
+
+/* ---------- Basis ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-base);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+  color: var(--color-text);
+  background: var(--color-bg);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+  padding-block: var(--space-xl);
+}
+
+main:focus {
+  outline: none; /* Fokus per Skip-Link, kein Rahmen um den ganzen Inhalt */
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  color: var(--color-primary);
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.15em;
+}
+
+a:hover {
+  text-decoration-thickness: 0.15em;
+}
+
+img,
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-inline: auto;
+  padding-inline: var(--space-m);
+}
+
+/* ---------- Sichtbarer Fokus (WCAG 2.4.7 / 2.4.11) ---------- */
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* ---------- Skip-Link ---------- */
+.skip-link {
+  position: absolute;
+  top: var(--space-s);
+  left: var(--space-s);
+  z-index: 100;
+  padding: var(--space-s) var(--space-m);
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  font-weight: 700;
+  border-radius: var(--radius);
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+.skip-link:focus-visible {
+  outline-color: var(--color-text);
+}
+
+/* ---------- Hinweis „Fiktiver Webshop“ ---------- */
+.fiktiv-hinweis {
+  margin: 0;
+  padding: var(--space-s) var(--space-m);
+  background: var(--color-text);
+  color: var(--color-on-primary);
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+/* ---------- Header ---------- */
+.site-header {
+  background: var(--color-surface);
+  border-bottom: 1px solid #D5DEE3;
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-m);
+  padding-block: var(--space-m);
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--color-primary);
+}
+
+.nav-list,
+.footer-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s) var(--space-l);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-list a {
+  display: inline-block;
+  padding-block: var(--space-xs); /* größere Klickfläche (WCAG 2.5.8) */
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.nav-list a:hover,
+.nav-list a[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-thickness: 0.15em;
+}
+
+/* ---------- Footer ---------- */
+.site-footer {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+  padding-block: var(--space-l);
+}
+
+.site-footer a {
+  color: var(--color-on-primary);
+}
+
+.site-footer :focus-visible {
+  outline-color: var(--color-on-primary);
+}
+
+.footer-note {
+  margin: var(--space-m) 0 0;
+  font-size: 0.95rem;
+}
+
+/* ---------- Bewegung reduzieren ---------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

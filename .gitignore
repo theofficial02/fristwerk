@@ -1,0 +1,12 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Node / Build
+node_modules/
+
+# Betriebssystem
+.DS_Store
+Thumbs.db
+desktop.ini
