@@ -2,6 +2,39 @@
    Fristwerk – Grundstyles
    ========================================================================== */
 
+/* ---------- Schrift: Atkinson Hyperlegible (SIL OFL 1.1, siehe licenses/) ---------- */
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/atkinson-hyperlegible-latin-400-italic.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../fonts/atkinson-hyperlegible-latin-700-italic.woff2") format("woff2");
+}
+
 /* ---------- Variablen ---------- */
 :root {
   /* Farben */
@@ -14,7 +47,7 @@
   --color-on-primary: #FFFFFF;
   --color-focus: #0B4F6C;
 
-  /* Schrift (Atkinson Hyperlegible wird in Schritt 2 lokal eingebunden) */
+  /* Schrift */
   --font-base: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --font-size-base: 1.125rem;    /* 18 px */
   --line-height-base: 1.6;
@@ -132,8 +165,22 @@ svg {
 
 /* ---------- Header ---------- */
 .site-header {
+  position: relative;
   background: var(--color-surface);
   border-bottom: 1px solid #D5DEE3;
+}
+
+/* Positionsmarke: oranger Eckwinkel, immer oben rechts (rein dekorativ) */
+.site-header::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-top: 0.5rem solid var(--color-accent);
+  border-right: 0.5rem solid var(--color-accent);
+  pointer-events: none;
 }
 
 .header-inner {
@@ -143,13 +190,18 @@ svg {
   justify-content: space-between;
   gap: var(--space-m);
   padding-block: var(--space-m);
+  padding-right: 3.5rem; /* Platz für den Eckwinkel */
 }
 
 .logo {
-  font-size: 1.5rem;
-  font-weight: 700;
+  display: inline-flex;
   text-decoration: none;
-  color: var(--color-primary);
+}
+
+.logo img {
+  display: block;
+  height: 2.5rem;
+  width: auto;
 }
 
 .nav-list,
