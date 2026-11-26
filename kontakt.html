@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kontakt – Fristwerk</title>
+  <meta name="description" content="Schreib dem Fristwerk-Team. Fiktiver Webshop – Studienprojekt.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+  <!-- Cookie-Banner (wird per JavaScript eingeblendet, solange keine Entscheidung gespeichert ist) -->
+  <section class="cookie-banner" id="cookie-banner" aria-labelledby="cookie-titel" hidden>
+    <div class="container">
+      <h2 id="cookie-titel" tabindex="-1">Cookies und lokale Speicherung</h2>
+      <p>Wir verwenden technisch notwendige Speicherung, damit die Website funktioniert. Mit deiner Einwilligung würden wir zusätzlich einen Analysedienst nutzen, um die Website zu verbessern. Deine Auswahl kannst du jederzeit über „Cookie-Einstellungen“ im Fußbereich ändern. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+
+      <details class="cookie-details" id="cookie-details">
+        <summary>Einstellungen anpassen</summary>
+        <fieldset>
+          <legend>Kategorien</legend>
+          <label>
+            <input type="checkbox" checked disabled>
+            <span><strong>Notwendig</strong> – speichert deine Cookie-Auswahl. Immer aktiv.</span>
+          </label>
+          <label>
+            <input type="checkbox" id="cookie-analyse">
+            <span><strong>Analyse</strong> – anonyme Nutzungsstatistik (in diesem Studienprojekt wird kein Analysedienst geladen).</span>
+          </label>
+        </fieldset>
+        <button type="button" class="button button-secondary" id="cookie-speichern">Auswahl speichern</button>
+      </details>
+
+      <p class="cookie-actions">
+        <button type="button" class="button button-primary" id="cookie-alle">Alle akzeptieren</button>
+        <button type="button" class="button button-primary" id="cookie-notwendig">Nur notwendige</button>
+      </p>
+    </div>
+  </section>
+
+  <p class="fiktiv-hinweis">Fiktiver Webshop – Studienprojekt. Es werden keine Bestellungen ausgeführt.</p>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="assets/img/wortbildmarke.svg" alt="Fristwerk – zur Startseite" width="185" height="40">
+      </a>
+      <nav aria-label="Hauptnavigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Start</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt" tabindex="-1">
+    <div class="container section seite">
+      <h1>Kontakt</h1>
+      <p>Fragen zu Fristwerk, Feedback oder Probleme? Schreib uns – wir melden uns in der Regel innerhalb von zwei Werktagen.</p>
+      <p>Lieber per E-Mail? <a href="mailto:hallo@fristwerk.example">hallo@fristwerk.example</a></p>
+
+      <div class="fehler-zusammenfassung" id="fehler-zusammenfassung" tabindex="-1" hidden>
+        <h2>Bitte korrigiere folgende Angaben:</h2>
+        <ul id="fehler-liste"></ul>
+      </div>
+
+      <form class="formular" id="kontakt-formular" action="#" method="post" novalidate>
+        <p class="pflicht-hinweis">Pflichtfelder sind mit <span aria-hidden="true">*</span><span class="visually-hidden">Stern</span> gekennzeichnet.</p>
+
+        <div class="feld">
+          <label for="name">Name <span aria-hidden="true">*</span></label>
+          <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-fehler">
+          <p class="feld-fehler" id="name-fehler" hidden></p>
+        </div>
+
+        <div class="feld">
+          <label for="email">E-Mail-Adresse <span aria-hidden="true">*</span></label>
+          <p class="feld-hilfe" id="email-hilfe">Zum Beispiel: name@beispiel.at</p>
+          <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-hilfe email-fehler">
+          <p class="feld-fehler" id="email-fehler" hidden></p>
+        </div>
+
+        <div class="feld">
+          <label for="betreff">Betreff</label>
+          <select id="betreff" name="betreff">
+            <option>Allgemeine Frage</option>
+            <option>Fristwerk Pro</option>
+            <option>Technisches Problem</option>
+            <option>Feedback</option>
+          </select>
+        </div>
+
+        <div class="feld">
+          <label for="nachricht">Nachricht <span aria-hidden="true">*</span></label>
+          <textarea id="nachricht" name="nachricht" rows="6" required aria-describedby="nachricht-fehler"></textarea>
+          <p class="feld-fehler" id="nachricht-fehler" hidden></p>
+        </div>
+
+        <p class="formular-hinweis">Wir verwenden deine Angaben nur, um deine Anfrage zu beantworten. Details findest du in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+
+        <button type="submit" class="button button-primary">Nachricht senden</button>
+      </form>
+
+      <p class="kauf-status" id="kontakt-status" role="status"></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav aria-label="Rechtliches">
+        <ul class="footer-list">
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="lizenzbedingungen.html">Lizenzbedingungen</a></li>
+          <li><a href="medien-lizenzen.html">Medien &amp; Lizenzen</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+          <li><button type="button" class="link-button" id="cookie-einstellungen" hidden>Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+      <p class="footer-note">© 2026 Fristwerk FlexCo (fiktiv) · Studienprojekt, TU Wien</p>
+    </div>
+  </footer>
+</body>
+</html>

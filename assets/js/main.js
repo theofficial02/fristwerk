@@ -35,6 +35,109 @@
   });
 })();
 
+/* ---------- Kontaktformular ----------
+   Prüft die Pflichtfelder, zeigt Fehler direkt am Feld und in einer
+   Zusammenfassung an und setzt den Fokus auf das erste fehlerhafte Feld.
+   Es wird nichts versendet. */
+(function () {
+  "use strict";
+
+  var formular = document.getElementById("kontakt-formular");
+  if (!formular) return;
+
+  var zusammenfassung = document.getElementById("fehler-zusammenfassung");
+  var liste = document.getElementById("fehler-liste");
+  var status = document.getElementById("kontakt-status");
+
+  var regeln = [
+    {
+      id: "name",
+      pruefen: function (wert) {
+        return wert ? "" : "Bitte gib deinen Namen ein.";
+      }
+    },
+    {
+      id: "email",
+      pruefen: function (wert) {
+        if (!wert) return "Bitte gib deine E-Mail-Adresse ein.";
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(wert)) {
+          return "Die E-Mail-Adresse ist ungültig. Sie braucht ein @ und eine Domain, z. B. name@beispiel.at.";
+        }
+        return "";
+      }
+    },
+    {
+      id: "nachricht",
+      pruefen: function (wert) {
+        return wert ? "" : "Bitte schreib eine Nachricht.";
+      }
+    }
+  ];
+
+  function fehlerSetzen(feld, text) {
+    var meldung = document.getElementById(feld.id + "-fehler");
+    if (text) {
+      feld.setAttribute("aria-invalid", "true");
+      meldung.textContent = text;
+      meldung.hidden = false;
+    } else {
+      feld.removeAttribute("aria-invalid");
+      meldung.textContent = "";
+      meldung.hidden = true;
+    }
+  }
+
+  formular.addEventListener("submit", function (ereignis) {
+    ereignis.preventDefault();
+    status.textContent = "";
+    liste.innerHTML = "";
+
+    var fehler = [];
+    regeln.forEach(function (regel) {
+      var feld = document.getElementById(regel.id);
+      var text = regel.pruefen(feld.value.trim());
+      fehlerSetzen(feld, text);
+      if (text) fehler.push({ feld: feld, text: text });
+    });
+
+    if (fehler.length) {
+      fehler.forEach(function (f) {
+        var eintrag = document.createElement("li");
+        var link = document.createElement("a");
+        link.href = "#" + f.feld.id;
+        link.textContent = f.text;
+        link.addEventListener("click", function (e) {
+          e.preventDefault();
+          f.feld.focus();
+        });
+        eintrag.appendChild(link);
+        liste.appendChild(eintrag);
+      });
+      zusammenfassung.hidden = false;
+      // Fokus auf das erste fehlerhafte Feld; der Screenreader liest Label und Fehler vor.
+      fehler[0].feld.focus();
+      return;
+    }
+
+    zusammenfassung.hidden = true;
+    formular.reset();
+    window.setTimeout(function () {
+      status.textContent =
+        "Danke! Deine Nachricht wurde simuliert – es wurde nichts gesendet, dies ist ein fiktiver Webshop.";
+    }, 100);
+  });
+
+  // Fehler am Feld verschwinden, sobald die Eingabe korrigiert wurde.
+  regeln.forEach(function (regel) {
+    var feld = document.getElementById(regel.id);
+    feld.addEventListener("blur", function () {
+      if (feld.getAttribute("aria-invalid") === "true") {
+        fehlerSetzen(feld, regel.pruefen(feld.value.trim()));
+      }
+    });
+  });
+})();
+
 /* ---------- Cookie-Banner (Opt-in) ----------
    Ohne Entscheidung ist nur „notwendig“ aktiv. Die Auswahl wird im
    localStorage unter "fristwerk-einwilligung" gespeichert und kann über
