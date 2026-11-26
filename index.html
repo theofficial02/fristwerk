@@ -13,6 +13,35 @@
 <body>
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
 
+  <!-- Cookie-Banner (wird per JavaScript eingeblendet, solange keine Entscheidung gespeichert ist) -->
+  <section class="cookie-banner" id="cookie-banner" aria-labelledby="cookie-titel" hidden>
+    <div class="container">
+      <h2 id="cookie-titel" tabindex="-1">Cookies und lokale Speicherung</h2>
+      <p>Wir verwenden technisch notwendige Speicherung, damit die Website funktioniert. Mit deiner Einwilligung würden wir zusätzlich einen Analysedienst nutzen, um die Website zu verbessern. Deine Auswahl kannst du jederzeit über „Cookie-Einstellungen“ im Fußbereich ändern. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+
+      <details class="cookie-details" id="cookie-details">
+        <summary>Einstellungen anpassen</summary>
+        <fieldset>
+          <legend>Kategorien</legend>
+          <label>
+            <input type="checkbox" checked disabled>
+            <span><strong>Notwendig</strong> – speichert deine Cookie-Auswahl. Immer aktiv.</span>
+          </label>
+          <label>
+            <input type="checkbox" id="cookie-analyse">
+            <span><strong>Analyse</strong> – anonyme Nutzungsstatistik (in diesem Studienprojekt wird kein Analysedienst geladen).</span>
+          </label>
+        </fieldset>
+        <button type="button" class="button button-secondary" id="cookie-speichern">Auswahl speichern</button>
+      </details>
+
+      <p class="cookie-actions">
+        <button type="button" class="button button-primary" id="cookie-alle">Alle akzeptieren</button>
+        <button type="button" class="button button-primary" id="cookie-notwendig">Nur notwendige</button>
+      </p>
+    </div>
+  </section>
+
   <p class="fiktiv-hinweis">Fiktiver Webshop – Studienprojekt. Es werden keine Bestellungen ausgeführt.</p>
 
   <header class="site-header">
@@ -145,6 +174,7 @@
           <li><a href="lizenzbedingungen.html">Lizenzbedingungen</a></li>
           <li><a href="medien-lizenzen.html">Medien &amp; Lizenzen</a></li>
           <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+          <li><button type="button" class="link-button" id="cookie-einstellungen" hidden>Cookie-Einstellungen</button></li>
         </ul>
       </nav>
       <p class="footer-note">© 2026 Fristwerk FlexCo (fiktiv) · Studienprojekt, TU Wien</p>
