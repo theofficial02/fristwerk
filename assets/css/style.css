@@ -87,7 +87,6 @@ body {
 
 main {
   flex: 1;
-  padding-block: var(--space-xl);
 }
 
 main:focus {
@@ -225,6 +224,272 @@ svg {
 .nav-list a[aria-current="page"] {
   text-decoration: underline;
   text-decoration-thickness: 0.15em;
+}
+
+/* ---------- Buttons ---------- */
+.button {
+  display: inline-block;
+  min-height: 2.75rem;
+  padding: 0.6rem 1.25rem;
+  border: 2px solid var(--color-primary);
+  border-radius: var(--radius);
+  font: inherit;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button-primary {
+  background: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.button-primary:hover {
+  background: #083A50;
+  border-color: #083A50;
+}
+
+.button-secondary {
+  background: var(--color-surface);
+  color: var(--color-primary);
+}
+
+.button-secondary:hover {
+  background: #E6EEF2;
+}
+
+/* ---------- Abschnitte ---------- */
+.section {
+  padding-block: var(--space-xl);
+}
+
+.section-alt {
+  background: var(--color-surface);
+  border-block: 1px solid #D5DEE3;
+}
+
+.section h2 {
+  margin-top: 0;
+  font-size: 2rem;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  padding-block: var(--space-xl);
+}
+
+.hero-inner {
+  display: grid;
+  gap: var(--space-l);
+  align-items: center;
+}
+
+@media (min-width: 52rem) {
+  .hero-inner {
+    grid-template-columns: 3fr 2fr;
+  }
+}
+
+.hero h1 {
+  margin: 0 0 var(--space-m);
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.eyebrow {
+  margin: 0 0 var(--space-s);
+  color: var(--color-accent-text);
+  font-weight: 700;
+}
+
+.lead {
+  font-size: 1.25rem;
+  max-width: 40ch;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-m);
+  margin-top: var(--space-l);
+}
+
+/* Beispiel-Wochenansicht */
+.woche {
+  padding: var(--space-l);
+  background: var(--color-surface);
+  border: 1px solid #D5DEE3;
+  border-top: 0.375rem solid var(--color-accent);
+  border-radius: var(--radius);
+}
+
+.woche-titel {
+  margin: 0 0 var(--space-m);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.woche-liste {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.woche-liste li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-s);
+  padding-block: var(--space-s);
+  border-bottom: 1px solid #E3E9EC;
+}
+
+.woche-liste li:last-child {
+  border-bottom: 0;
+}
+
+.tag {
+  min-width: 2rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+/* ---------- Badge ---------- */
+.badge {
+  display: inline-block;
+  margin: 0;
+  padding: 0.1rem 0.6rem;
+  border: 2px solid var(--color-accent-text);
+  border-radius: 999px;
+  color: var(--color-accent-text);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+/* ---------- Funktionskarten ---------- */
+.karten-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
+  gap: var(--space-m);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.karte {
+  padding: var(--space-l);
+  background: var(--color-surface);
+  border: 1px solid #D5DEE3;
+  border-radius: var(--radius);
+}
+
+.karte h3 {
+  margin-top: 0;
+}
+
+.karte p {
+  margin-bottom: 0;
+}
+
+/* Liste mit Häkchen */
+.haken-liste {
+  padding: 0;
+  list-style: none;
+}
+
+.haken-liste li {
+  position: relative;
+  padding-left: 1.75rem;
+  margin-block: var(--space-s);
+}
+
+.haken-liste li::before {
+  content: "";
+  position: absolute;
+  left: 0.25rem;
+  top: 0.35em;
+  width: 0.5rem;
+  height: 0.9rem;
+  border-right: 3px solid var(--color-primary);
+  border-bottom: 3px solid var(--color-primary);
+  transform: rotate(45deg);
+}
+
+/* ---------- Preise ---------- */
+.preis-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(18rem, 100%), 1fr));
+  gap: var(--space-l);
+  margin-top: var(--space-l);
+}
+
+.preis-karte {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-l);
+  background: var(--color-surface);
+  border: 1px solid #D5DEE3;
+  border-radius: var(--radius);
+}
+
+.preis-karte h3 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.preis-karte .button {
+  margin-top: auto;
+}
+
+.preis-karte-hervorgehoben {
+  border: 2px solid var(--color-primary);
+}
+
+.preis-karte-hervorgehoben .badge {
+  align-self: flex-start;
+  margin-bottom: var(--space-s);
+}
+
+.preis .betrag {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.abrechnung {
+  margin: var(--space-m) 0 0;
+  padding: var(--space-m);
+  border: 1px solid #B8C7CF;
+  border-radius: var(--radius);
+}
+
+.abrechnung legend {
+  padding-inline: var(--space-xs);
+  font-weight: 700;
+}
+
+.abrechnung label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-s);
+  padding-block: var(--space-xs);
+  cursor: pointer;
+}
+
+.abrechnung input {
+  width: 1.25rem;
+  height: 1.25rem;
+  accent-color: var(--color-primary);
+}
+
+.kauf-status:not(:empty) {
+  margin-top: var(--space-l);
+  padding: var(--space-m);
+  background: #E6EEF2;
+  border-left: 0.375rem solid var(--color-primary);
+  border-radius: var(--radius);
+  font-weight: 700;
 }
 
 /* ---------- Footer ---------- */

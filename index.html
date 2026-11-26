@@ -8,6 +8,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
@@ -30,10 +31,109 @@
   </header>
 
   <main id="inhalt" tabindex="-1">
-    <div class="container">
-      <h1>Fristwerk</h1>
-      <p>Alle Fristen deines Semesters an einem Ort.</p>
-    </div>
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-titel">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">Fristen- und Semesterplaner für Studierende</p>
+          <h1 id="hero-titel">Nie wieder eine Abgabe verpassen.</h1>
+          <p class="lead">Fristwerk sammelt Abgaben, Anmeldefristen und Prüfungstermine aus Lernplattform und Prüfungsverwaltung an einem Ort – und erinnert dich rechtzeitig.</p>
+          <p class="hero-actions">
+            <a class="button button-primary" href="#preise">Preise ansehen</a>
+            <a class="button button-secondary" href="#funktionen">Funktionen</a>
+          </p>
+        </div>
+
+        <!-- Beispiel-Wochenansicht (dekorative Vorschau, Inhalt als Liste lesbar) -->
+        <div class="woche">
+          <p class="woche-titel">Beispiel: deine Woche</p>
+          <ul class="woche-liste">
+            <li><span class="tag">Mo</span> Übungsblatt 5 – Analysis <span class="badge">heute</span></li>
+            <li><span class="tag">Mi</span> Anmeldung Prüfung Algorithmen</li>
+            <li><span class="tag">Do</span> Laborprotokoll Physik</li>
+            <li><span class="tag">Fr</span> Abgabe Projekt – Software Engineering</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Funktionen -->
+    <section class="section" id="funktionen" aria-labelledby="funktionen-titel">
+      <div class="container">
+        <h2 id="funktionen-titel">Was Fristwerk kann</h2>
+        <ul class="karten-grid">
+          <li class="karte">
+            <h3>Fristen sammeln</h3>
+            <p>Importiere Termine per Kalender-Link (iCal) aus Lernplattform und Prüfungsverwaltung oder trage sie selbst ein.</p>
+          </li>
+          <li class="karte">
+            <h3>Rechtzeitig erinnert</h3>
+            <p>Du bestimmst, wann du erinnert wirst – eine Woche, einen Tag oder eine Stunde vor der Frist.</p>
+          </li>
+          <li class="karte">
+            <h3>Wochenansicht</h3>
+            <p>Alle Abgaben und Prüfungen der Woche auf einen Blick, sortiert nach Dringlichkeit.</p>
+          </li>
+          <li class="karte">
+            <h3>Semesterüberblick</h3>
+            <p>Sieh frühzeitig, wann sich Prüfungen und Abgaben häufen, und plane deine Lernzeit danach.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Zielgruppe -->
+    <section class="section section-alt" aria-labelledby="zielgruppe-titel">
+      <div class="container">
+        <h2 id="zielgruppe-titel">Für wen ist Fristwerk?</h2>
+        <p>Für alle Studierenden, die mehrere Lehrveranstaltungen parallel jonglieren – besonders in technischen Studien mit vielen Übungsblättern, Laborterminen und Prüfungsanmeldungen.</p>
+        <ul class="haken-liste">
+          <li>Du verlierst bei verschiedenen Plattformen den Überblick.</li>
+          <li>Du hast schon einmal eine Anmeldefrist knapp verpasst.</li>
+          <li>Du willst dein Semester planen, statt nur zu reagieren.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Preise -->
+    <section class="section" id="preise" aria-labelledby="preise-titel">
+      <div class="container">
+        <h2 id="preise-titel">Preise</h2>
+        <p>Alle Preise inkl. 20 % USt.</p>
+
+        <div class="preis-grid">
+          <article class="preis-karte" aria-labelledby="free-titel">
+            <h3 id="free-titel">Free</h3>
+            <p class="preis"><span class="betrag">0 €</span></p>
+            <ul class="haken-liste">
+              <li>Fristen manuell eintragen</li>
+              <li>Wochenansicht</li>
+              <li>Eine Erinnerung pro Frist</li>
+            </ul>
+            <button type="button" class="button button-secondary js-kaufen" data-produkt="Free">Kostenlos starten</button>
+          </article>
+
+          <article class="preis-karte preis-karte-hervorgehoben" aria-labelledby="pro-titel">
+            <p class="badge">Empfohlen</p>
+            <h3 id="pro-titel">Pro</h3>
+            <fieldset class="abrechnung">
+              <legend>Abrechnungszeitraum</legend>
+              <label><input type="radio" name="pro-zeitraum" value="monatlich" checked> monatlich – 3,99 €/Monat</label>
+              <label><input type="radio" name="pro-zeitraum" value="jährlich"> jährlich – 39 €/Jahr</label>
+            </fieldset>
+            <ul class="haken-liste">
+              <li>Alles aus Free</li>
+              <li>Import per Kalender-Link (iCal)</li>
+              <li>Beliebig viele Erinnerungen</li>
+              <li>Semesterüberblick und Export</li>
+            </ul>
+            <button type="button" class="button button-primary js-kaufen" data-produkt="Pro">Pro kaufen</button>
+          </article>
+        </div>
+
+        <p class="kauf-status" id="kauf-status" role="status"></p>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
