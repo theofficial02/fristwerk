@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Über uns – Fristwerk</title>
+  <meta name="description" content="Über Fristwerk und unsere Marken. Fiktiver Webshop – Studienprojekt.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+  <!-- Cookie-Banner (wird per JavaScript eingeblendet, solange keine Entscheidung gespeichert ist) -->
+  <section class="cookie-banner" id="cookie-banner" aria-labelledby="cookie-titel" hidden>
+    <div class="container">
+      <h2 id="cookie-titel" tabindex="-1">Cookies und lokale Speicherung</h2>
+      <p>Wir verwenden technisch notwendige Speicherung, damit die Website funktioniert. Mit deiner Einwilligung würden wir zusätzlich einen Analysedienst nutzen, um die Website zu verbessern. Deine Auswahl kannst du jederzeit über „Cookie-Einstellungen“ im Fußbereich ändern. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+
+      <details class="cookie-details" id="cookie-details">
+        <summary>Einstellungen anpassen</summary>
+        <fieldset>
+          <legend>Kategorien</legend>
+          <label>
+            <input type="checkbox" checked disabled>
+            <span><strong>Notwendig</strong> – speichert deine Cookie-Auswahl. Immer aktiv.</span>
+          </label>
+          <label>
+            <input type="checkbox" id="cookie-analyse">
+            <span><strong>Analyse</strong> – anonyme Nutzungsstatistik (in diesem Studienprojekt wird kein Analysedienst geladen).</span>
+          </label>
+        </fieldset>
+        <button type="button" class="button button-secondary" id="cookie-speichern">Auswahl speichern</button>
+      </details>
+
+      <p class="cookie-actions">
+        <button type="button" class="button button-primary" id="cookie-alle">Alle akzeptieren</button>
+        <button type="button" class="button button-primary" id="cookie-notwendig">Nur notwendige</button>
+      </p>
+    </div>
+  </section>
+
+  <p class="fiktiv-hinweis">Fiktiver Webshop – Studienprojekt. Es werden keine Bestellungen ausgeführt.</p>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="assets/img/wortbildmarke.svg" alt="Fristwerk – zur Startseite" width="185" height="40">
+      </a>
+      <nav aria-label="Hauptnavigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Start</a></li>
+          <li><a href="ueber-uns.html" aria-current="page">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt" tabindex="-1">
+    <div class="container section seite">
+      <h1>Über uns</h1>
+      <!-- TODO Theodor: Einleitung zum Unternehmen (wer, seit wann, Team von 4, Idee hinter Fristwerk). -->
+      <p class="platzhalter">[Text folgt: Einleitung zu Fristwerk und dem Team]</p>
+
+      <h2>Unsere Marken</h2>
+      <!-- TODO Theodor: kurz erklären, dass Fristwerk drei Markenformen nutzt und warum. -->
+      <p class="platzhalter">[Text folgt: Überblick über die drei Markenformen]</p>
+
+      <h3>Wortbildmarke</h3>
+      <figure class="marke">
+        <img src="assets/img/wortbildmarke.svg" alt="Wortbildmarke Fristwerk: Kalenderblatt mit orangem Häkchen, daneben der Schriftzug Fristwerk in Dunkelblau" width="296" height="64">
+      </figure>
+      <!-- TODO Theodor: Bedeutung (Kalenderblatt = Fristen, Häkchen = erledigt, Farben, Schrift). -->
+      <p class="platzhalter">[Text folgt: Bedeutung der Wortbildmarke]</p>
+
+      <h3>Klangmarke</h3>
+      <figure class="marke">
+        <audio controls preload="metadata" src="assets/audio/klangmarke.mp3">
+          Dein Browser kann die Audiodatei nicht abspielen. <a href="assets/audio/klangmarke.mp3">Klangmarke herunterladen (MP3, 21 KB)</a>
+        </audio>
+        <figcaption>
+          <strong>Textalternative:</strong> Drei kurze, aufsteigende Töne (E5 – G5 – C6), der letzte klingt länger aus. Dauer etwa 1,3 Sekunden, ohne Sprache.
+        </figcaption>
+      </figure>
+      <!-- TODO Theodor: Bedeutung (aufsteigend = Fortschritt / Frist geschafft), Einsatz z. B. als Erinnerungston. -->
+      <p class="platzhalter">[Text folgt: Bedeutung der Klangmarke]</p>
+
+      <h3>Positionsmarke</h3>
+      <figure class="marke">
+        <img src="assets/img/positionsmarke.svg" alt="Schema der Positionsmarke: oranger Eckwinkel in der rechten oberen Ecke einer Fläche" width="240" height="150">
+      </figure>
+      <!-- TODO Theodor: Bedeutung und Position (immer oben rechts, auf jeder Seite im Header). -->
+      <p class="platzhalter">[Text folgt: Bedeutung der Positionsmarke]</p>
+
+      <h2>Waren- und Dienstleistungsklassen (Nizza-Klassifikation)</h2>
+      <!-- TODO Theodor: Begründung, warum Klassen 9 und 42 und bewusst nicht 35/41. -->
+      <p class="platzhalter">[Text folgt: Begründung der Klassenwahl]</p>
+      <div class="tabelle-scroll" tabindex="0" role="region" aria-labelledby="nizza-titel">
+        <table>
+          <caption id="nizza-titel">Gewählte Nizza-Klassen für die Marke Fristwerk</caption>
+          <thead>
+            <tr>
+              <th scope="col">Klasse</th>
+              <th scope="col">Bereich</th>
+              <th scope="col">Bezug zu Fristwerk</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">9</th>
+              <td>Waren: u. a. Computersoftware, herunterladbare Software und Apps</td>
+              <td>Fristwerk-App für Computer und Smartphone</td>
+            </tr>
+            <tr>
+              <th scope="row">42</th>
+              <td>Dienstleistungen: u. a. Software as a Service (SaaS), Entwicklung und Bereitstellung von Software</td>
+              <td>Fristwerk als Online-Dienst im Browser, Synchronisation</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Markenrecherche</h2>
+      <dl class="angaben">
+        <dt>Datum</dt>
+        <dd>25.11.2026</dd>
+        <dt>Datenbank</dt>
+        <dd>TMview (EUIPO)</dd>
+        <dt>Suchbegriff</dt>
+        <dd>„fristwerk“, unscharfe Suche</dd>
+        <dt>Ergebnis</dt>
+        <dd>Keine identische Marke gefunden</dd>
+      </dl>
+      <div class="tabelle-scroll" tabindex="0" role="region" aria-labelledby="recherche-titel">
+        <table>
+          <caption id="recherche-titel">Ähnliche Marken aus der Recherche</caption>
+          <thead>
+            <tr>
+              <th scope="col">Marke</th>
+              <th scope="col">Register</th>
+              <th scope="col">Nizza-Klassen</th>
+              <th scope="col">Anmerkung</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">FistWerk</th>
+              <td>DPMA (Deutschland)</td>
+              <td>43</td>
+              <td>–</td>
+            </tr>
+            <tr>
+              <th scope="row">FISTWERK</th>
+              <td>DPMA (Deutschland)</td>
+              <td>35, 38, 41</td>
+              <td>–</td>
+            </tr>
+            <tr>
+              <th scope="row">WRISTWERK</th>
+              <td>USPTO (USA)</td>
+              <td>14</td>
+              <td>beendet</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <!-- TODO Theodor: Bewertung (keine Klassenüberschneidung mit 9/42) + Ergebnisse Logo-Bildsuche und Madrid Monitor ergänzen. -->
+      <p class="platzhalter">[Text folgt: Bewertung der Recherche, Logo-Bildsuche und Madrid Monitor]</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav aria-label="Rechtliches">
+        <ul class="footer-list">
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="lizenzbedingungen.html">Lizenzbedingungen</a></li>
+          <li><a href="medien-lizenzen.html">Medien &amp; Lizenzen</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+          <li><button type="button" class="link-button" id="cookie-einstellungen" hidden>Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+      <p class="footer-note">© 2026 Fristwerk FlexCo (fiktiv) · Studienprojekt, TU Wien</p>
+    </div>
+  </footer>
+</body>
+</html>

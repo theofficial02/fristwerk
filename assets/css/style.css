@@ -647,6 +647,69 @@ svg {
   }
 }
 
+/* Platzhalter für Texte, die noch geschrieben werden */
+.platzhalter {
+  padding: var(--space-s) var(--space-m);
+  border: 2px dashed var(--color-accent-text);
+  border-radius: var(--radius);
+  color: var(--color-accent-text);
+  font-style: italic;
+}
+
+/* ---------- Marken ---------- */
+.marke {
+  margin: var(--space-m) 0;
+  padding: var(--space-l);
+  background: var(--color-surface);
+  border: 1px solid #D5DEE3;
+  border-radius: var(--radius);
+}
+
+.marke img {
+  display: block;
+}
+
+.marke audio {
+  display: block;
+  width: 100%;
+  max-width: 24rem;
+}
+
+.marke figcaption {
+  margin-top: var(--space-m);
+}
+
+/* ---------- Tabellen ---------- */
+/* Breite Tabellen scrollen in ihrem Bereich statt die Seite zu verbreitern (WCAG 1.4.10) */
+.tabelle-scroll {
+  overflow-x: auto;
+  margin-block: var(--space-m) var(--space-l);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-surface);
+}
+
+caption {
+  padding-bottom: var(--space-s);
+  font-weight: 700;
+  text-align: left;
+}
+
+th,
+td {
+  padding: var(--space-s) var(--space-m);
+  border: 1px solid #B8C7CF;
+  text-align: left;
+  vertical-align: top;
+}
+
+thead th {
+  background: #E6EEF2;
+}
+
 /* ---------- Formular ---------- */
 .formular {
   margin-top: var(--space-l);

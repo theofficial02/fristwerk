@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" role="img" aria-labelledby="t">
+  <title id="t">Schema der Positionsmarke: oranger Eckwinkel in der rechten oberen Ecke einer Fläche</title>
+  <rect x="1" y="1" width="238" height="148" fill="#FFFFFF" stroke="#5E7480" stroke-width="2"/>
+  <path d="M196 6h38v38" fill="none" stroke="#E8590C" stroke-width="10"/>
+  <rect x="20" y="24" width="90" height="12" rx="3" fill="#0B4F6C"/>
+  <rect x="20" y="52" width="150" height="8" rx="3" fill="#B8C7CF"/>
+  <rect x="20" y="70" width="130" height="8" rx="3" fill="#B8C7CF"/>
+  <rect x="20" y="88" width="140" height="8" rx="3" fill="#B8C7CF"/>
+</svg>
