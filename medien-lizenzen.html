@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Medien &amp; Lizenzen – Fristwerk</title>
+  <meta name="description" content="Urheber, Quellen und Lizenzen aller verwendeten Werke. Fiktiver Webshop – Studienprojekt.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+  <!-- Cookie-Banner (wird per JavaScript eingeblendet, solange keine Entscheidung gespeichert ist) -->
+  <section class="cookie-banner" id="cookie-banner" aria-labelledby="cookie-titel" hidden>
+    <div class="container">
+      <h2 id="cookie-titel" tabindex="-1">Cookies und lokale Speicherung</h2>
+      <p>Wir verwenden technisch notwendige Speicherung, damit die Website funktioniert. Mit deiner Einwilligung würden wir zusätzlich einen Analysedienst nutzen, um die Website zu verbessern. Deine Auswahl kannst du jederzeit über „Cookie-Einstellungen“ im Fußbereich ändern. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+
+      <details class="cookie-details" id="cookie-details">
+        <summary>Einstellungen anpassen</summary>
+        <fieldset>
+          <legend>Kategorien</legend>
+          <label>
+            <input type="checkbox" checked disabled>
+            <span><strong>Notwendig</strong> – speichert deine Cookie-Auswahl. Immer aktiv.</span>
+          </label>
+          <label>
+            <input type="checkbox" id="cookie-analyse">
+            <span><strong>Analyse</strong> – anonyme Nutzungsstatistik (in diesem Studienprojekt wird kein Analysedienst geladen).</span>
+          </label>
+        </fieldset>
+        <button type="button" class="button button-secondary" id="cookie-speichern">Auswahl speichern</button>
+      </details>
+
+      <p class="cookie-actions">
+        <button type="button" class="button button-primary" id="cookie-alle">Alle akzeptieren</button>
+        <button type="button" class="button button-primary" id="cookie-notwendig">Nur notwendige</button>
+      </p>
+    </div>
+  </section>
+
+  <p class="fiktiv-hinweis">Fiktiver Webshop – Studienprojekt. Es werden keine Bestellungen ausgeführt.</p>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="assets/img/wortbildmarke.svg" alt="Fristwerk – zur Startseite" width="185" height="40">
+      </a>
+      <nav aria-label="Hauptnavigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Start</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt" tabindex="-1">
+    <div class="container section seite seite-breit">
+      <h1>Medien &amp; Lizenzen</h1>
+      <p>Auf dieser Seite sind alle auf der Website verwendeten Schriften, Bilder, Töne und sonstigen Werke mit Urheber, Quelle und Lizenz aufgeführt.</p>
+
+      <!-- TODO: Urheberschaft der eigenen Werke (Logo, Positionsmarke, Klangmarke, Code) klären: wer wird als Urheber genannt? (§ 1 UrhG: eigentümliche geistige Schöpfung eines Menschen) -->
+      <!-- TODO: Lizenz der eigenen Werke festlegen ("alle Rechte vorbehalten" oder offene Lizenz) und mit den Lizenzbedingungen abstimmen. -->
+      <div class="tabelle-scroll" tabindex="0" role="region" aria-labelledby="credits-titel">
+        <table>
+          <caption id="credits-titel">Verwendete Werke</caption>
+          <thead>
+            <tr>
+              <th scope="col">Titel</th>
+              <th scope="col">Urheber / Rechteinhaber</th>
+              <th scope="col">Quelle</th>
+              <th scope="col">Lizenz</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Schrift „Atkinson Hyperlegible“ (Normal, Kursiv, Fett, Fett Kursiv; Zeichensatz Latin, woff2)</th>
+              <td>Braille Institute of America, Inc.</td>
+              <td><a href="https://fontsource.org/fonts/atkinson-hyperlegible">Fontsource</a> (Paket <code>@fontsource/atkinson-hyperlegible</code>, Version 5.3.0)</td>
+              <td><a href="licenses/OFL-1.1-Atkinson-Hyperlegible.txt">SIL Open Font License 1.1</a></td>
+            </tr>
+            <tr>
+              <th scope="row">Wortbildmarke, Bildzeichen und Favicon (SVG)</th>
+              <td>Fristwerk FlexCo (eigene Erstellung)</td>
+              <td>Eigene Gestaltung; der Schriftzug besteht aus in Pfade umgewandelten Zeichen der Schrift „Atkinson Hyperlegible“</td>
+              <td>© Fristwerk FlexCo, alle Rechte vorbehalten</td>
+            </tr>
+            <tr>
+              <th scope="row">Schema der Positionsmarke (SVG)</th>
+              <td>Fristwerk FlexCo (eigene Erstellung)</td>
+              <td>Eigene Gestaltung</td>
+              <td>© Fristwerk FlexCo, alle Rechte vorbehalten</td>
+            </tr>
+            <tr>
+              <th scope="row">Klangmarke (MP3)</th>
+              <td>Fristwerk FlexCo (eigene Erstellung)</td>
+              <td>Synthetisch erzeugt, ohne fremde Tonaufnahmen oder Samples</td>
+              <td>© Fristwerk FlexCo, alle Rechte vorbehalten</td>
+            </tr>
+            <tr>
+              <th scope="row">Quellcode der Website (HTML, CSS, JavaScript)</th>
+              <td>Fristwerk FlexCo (eigene Erstellung)</td>
+              <td>Eigene Programmierung</td>
+              <td>© Fristwerk FlexCo, alle Rechte vorbehalten</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Lizenztexte</h2>
+      <ul>
+        <li><a href="licenses/OFL-1.1-Atkinson-Hyperlegible.txt">SIL Open Font License 1.1 – Atkinson Hyperlegible</a> (Textdatei, Englisch)</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav aria-label="Rechtliches">
+        <ul class="footer-list">
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="lizenzbedingungen.html">Lizenzbedingungen</a></li>
+          <li><a href="medien-lizenzen.html" aria-current="page">Medien &amp; Lizenzen</a></li>
+          <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+          <li><button type="button" class="link-button" id="cookie-einstellungen" hidden>Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+      <p class="footer-note">© 2026 Fristwerk FlexCo (fiktiv) · Studienprojekt, TU Wien</p>
+    </div>
+  </footer>
+</body>
+</html>

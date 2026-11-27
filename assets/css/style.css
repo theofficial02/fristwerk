@@ -590,6 +590,11 @@ svg {
   max-width: 48rem;
 }
 
+/* Seiten mit breiten Tabellen */
+.seite-breit > .tabelle-scroll {
+  max-width: none;
+}
+
 .seite h1 {
   margin-top: 0;
   font-size: clamp(2rem, 5vw, 2.75rem);
