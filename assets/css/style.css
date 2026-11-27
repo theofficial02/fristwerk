@@ -652,6 +652,24 @@ svg {
   }
 }
 
+/* Inhaltsverzeichnis auf langen Seiten */
+.inhaltsverzeichnis {
+  margin-block: var(--space-l);
+  padding: var(--space-m) var(--space-l);
+  background: var(--color-surface);
+  border: 1px solid #D5DEE3;
+  border-radius: var(--radius);
+}
+
+.inhaltsverzeichnis h2 {
+  margin-top: 0;
+  font-size: 1.25rem;
+}
+
+.inhaltsverzeichnis li {
+  margin-block: var(--space-xs);
+}
+
 /* Platzhalter für Texte, die noch geschrieben werden */
 .platzhalter {
   padding: var(--space-s) var(--space-m);
