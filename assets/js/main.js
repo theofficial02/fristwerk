@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Fristwerk – Skripte
+   Fristwerk: Skripte
    ========================================================================== */
 
 /* ---------- Kauf-Mock ----------
@@ -29,7 +29,7 @@
       status.textContent = "";
       window.setTimeout(function () {
         status.textContent =
-          "Bestellung simuliert: " + text + ". Es wurde nichts bestellt und nichts verrechnet – dies ist ein fiktiver Webshop.";
+          "Bestellung simuliert: " + text + ". Es wurde nichts bestellt und nichts verrechnet, dies ist ein fiktiver Webshop.";
       }, 100);
     });
   });
@@ -123,7 +123,7 @@
     formular.reset();
     window.setTimeout(function () {
       status.textContent =
-        "Danke! Deine Nachricht wurde simuliert – es wurde nichts gesendet, dies ist ein fiktiver Webshop.";
+        "Danke! Deine Nachricht wurde simuliert. Es wurde nichts gesendet, dies ist ein fiktiver Webshop.";
     }, 100);
   });
 

@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Fristwerk – Grundstyles
+   Fristwerk: Grundstyles
    ========================================================================== */
 
 /* ---------- Schrift: Atkinson Hyperlegible (SIL OFL 1.1, siehe licenses/) ---------- */
@@ -42,7 +42,7 @@
   --color-text: #1A2B33;
   --color-bg: #F7F9FA;
   --color-surface: #FFFFFF;
-  --color-accent: #E8590C;       /* Orange – NUR dekorativ, nicht für Text */
+  --color-accent: #E8590C;       /* Orange, NUR dekorativ, nicht für Text */
   --color-accent-text: #B4410A;  /* Orange für Schrift/Badges (Kontrast ≥ 4,5:1) */
   --color-on-primary: #FFFFFF;
   --color-focus: #0B4F6C;
@@ -99,6 +99,9 @@ h2,
 h3 {
   line-height: 1.25;
   color: var(--color-primary);
+  /* lange Wörter wie „Datenschutzerklärung“ bei 320 px umbrechen (WCAG 1.4.10) */
+  overflow-wrap: break-word;
+  hyphens: auto;
 }
 
 a {
@@ -131,6 +134,12 @@ svg {
   border-radius: 2px;
 }
 
+/* Audio-Player: Fokus liegt auf den internen Bedienelementen, daher Rahmen um den ganzen Player */
+audio:focus-within {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
 /* ---------- Skip-Link ---------- */
 .skip-link {
   position: absolute;
@@ -161,6 +170,10 @@ svg {
   color: var(--color-on-primary);
   font-size: 0.95rem;
   text-align: center;
+}
+
+.fiktiv-hinweis p {
+  margin: 0;
 }
 
 /* ---------- Header ---------- */
@@ -819,6 +832,12 @@ thead th {
 
 .site-footer a {
   color: var(--color-on-primary);
+}
+
+/* aktuelle Seite auch im Footer erkennbar */
+.site-footer a[aria-current="page"] {
+  font-weight: 700;
+  text-decoration-thickness: 0.15em;
 }
 
 .site-footer :focus-visible {

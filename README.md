@@ -1,6 +1,6 @@
 # Fristwerk
 
-**Fiktiver Webshop – Studienprojekt** für die Lehrveranstaltung *Daten- und Informatikrecht* (TU Wien, 280.A69).
+**Fiktiver Webshop (Studienprojekt)** für die Lehrveranstaltung *Daten- und Informatikrecht* (TU Wien, 280.A69).
 
 Fristwerk ist ein (erfundener) Fristen- und Semesterplaner für Studierende. Die Website ist eine
 nicht-funktionale Mock-Webseite: Es werden keine Bestellungen ausgeführt und nichts verrechnet.

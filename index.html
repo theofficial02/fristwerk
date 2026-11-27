@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fristwerk – Fristen- und Semesterplaner für Studierende</title>
-  <meta name="description" content="Fristwerk sammelt deine Abgabe- und Prüfungsfristen an einem Ort. Fiktiver Webshop – Studienprojekt.">
+  <title>Fristwerk: Fristen- und Semesterplaner für Studierende</title>
+  <meta name="description" content="Fristwerk sammelt deine Abgabe- und Prüfungsfristen an einem Ort. Fiktiver Webshop (Studienprojekt).">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
@@ -25,11 +25,11 @@
           <legend>Kategorien</legend>
           <label>
             <input type="checkbox" checked disabled>
-            <span><strong>Notwendig</strong> – speichert deine Cookie-Auswahl. Immer aktiv.</span>
+            <span><strong>Notwendig:</strong> speichert deine Cookie-Auswahl. Immer aktiv.</span>
           </label>
           <label>
             <input type="checkbox" id="cookie-analyse">
-            <span><strong>Analyse</strong> – anonyme Nutzungsstatistik (in diesem Studienprojekt wird kein Analysedienst geladen).</span>
+            <span><strong>Analyse:</strong> anonyme Nutzungsstatistik (in diesem Studienprojekt wird kein Analysedienst geladen).</span>
           </label>
         </fieldset>
         <button type="button" class="button button-secondary" id="cookie-speichern">Auswahl speichern</button>
@@ -42,12 +42,14 @@
     </div>
   </section>
 
-  <p class="fiktiv-hinweis">Fiktiver Webshop – Studienprojekt. Es werden keine Bestellungen ausgeführt.</p>
+  <aside class="fiktiv-hinweis" aria-label="Hinweis zum Studienprojekt">
+    <p>Fiktiver Webshop (Studienprojekt). Es werden keine Bestellungen ausgeführt.</p>
+  </aside>
 
   <header class="site-header">
     <div class="container header-inner">
       <a class="logo" href="index.html">
-        <img src="assets/img/wortbildmarke.svg" alt="Fristwerk – zur Startseite" width="185" height="40">
+        <img src="assets/img/wortbildmarke.svg" alt="Fristwerk, zur Startseite" width="185" height="40">
       </a>
       <nav aria-label="Hauptnavigation">
         <ul class="nav-list">
@@ -66,7 +68,7 @@
         <div class="hero-text">
           <p class="eyebrow">Fristen- und Semesterplaner für Studierende</p>
           <h1 id="hero-titel">Nie wieder eine Abgabe verpassen.</h1>
-          <p class="lead">Fristwerk sammelt Abgaben, Anmeldefristen und Prüfungstermine aus Lernplattform und Prüfungsverwaltung an einem Ort – und erinnert dich rechtzeitig.</p>
+          <p class="lead">Fristwerk sammelt Abgaben, Anmeldefristen und Prüfungstermine aus Lernplattform und Prüfungsverwaltung an einem Ort und erinnert dich rechtzeitig.</p>
           <p class="hero-actions">
             <a class="button button-primary" href="#preise">Preise ansehen</a>
             <a class="button button-secondary" href="#funktionen">Funktionen</a>
@@ -77,10 +79,10 @@
         <div class="woche">
           <p class="woche-titel">Beispiel: deine Woche</p>
           <ul class="woche-liste">
-            <li><span class="tag">Mo</span> Übungsblatt 5 – Analysis <span class="badge">heute</span></li>
+            <li><span class="tag">Mo</span> Übungsblatt 5: Analysis <span class="badge">heute</span></li>
             <li><span class="tag">Mi</span> Anmeldung Prüfung Algorithmen</li>
             <li><span class="tag">Do</span> Laborprotokoll Physik</li>
-            <li><span class="tag">Fr</span> Abgabe Projekt – Software Engineering</li>
+            <li><span class="tag">Fr</span> Abgabe Projekt: Software Engineering</li>
           </ul>
         </div>
       </div>
@@ -97,7 +99,7 @@
           </li>
           <li class="karte">
             <h3>Rechtzeitig erinnert</h3>
-            <p>Du bestimmst, wann du erinnert wirst – eine Woche, einen Tag oder eine Stunde vor der Frist.</p>
+            <p>Du bestimmst, wann du erinnert wirst: eine Woche, einen Tag oder eine Stunde vor der Frist.</p>
           </li>
           <li class="karte">
             <h3>Wochenansicht</h3>
@@ -115,7 +117,7 @@
     <section class="section section-alt" aria-labelledby="zielgruppe-titel">
       <div class="container">
         <h2 id="zielgruppe-titel">Für wen ist Fristwerk?</h2>
-        <p>Für alle Studierenden, die mehrere Lehrveranstaltungen parallel jonglieren – besonders in technischen Studien mit vielen Übungsblättern, Laborterminen und Prüfungsanmeldungen.</p>
+        <p>Für alle Studierenden, die mehrere Lehrveranstaltungen parallel jonglieren, besonders in technischen Studien mit vielen Übungsblättern, Laborterminen und Prüfungsanmeldungen.</p>
         <ul class="haken-liste">
           <li>Du verlierst bei verschiedenen Plattformen den Überblick.</li>
           <li>Du hast schon einmal eine Anmeldefrist knapp verpasst.</li>
@@ -147,8 +149,8 @@
             <h3 id="pro-titel">Pro</h3>
             <fieldset class="abrechnung">
               <legend>Abrechnungszeitraum</legend>
-              <label><input type="radio" name="pro-zeitraum" value="monatlich" checked> monatlich – 3,99 €/Monat</label>
-              <label><input type="radio" name="pro-zeitraum" value="jährlich"> jährlich – 39 €/Jahr</label>
+              <label><input type="radio" name="pro-zeitraum" value="monatlich" checked> monatlich: 3,99 €/Monat</label>
+              <label><input type="radio" name="pro-zeitraum" value="jährlich"> jährlich: 39 €/Jahr</label>
             </fieldset>
             <ul class="haken-liste">
               <li>Alles aus Free</li>
