@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Erklärung zur Barrierefreiheit | Fristwerk</title>
+  <meta name="description" content="Wie barrierefrei die Fristwerk-Website ist und wie du Barrieren melden kannst. Fiktiver Webshop (Studienprojekt).">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
+
+  <!-- Cookie-Banner (wird per JavaScript eingeblendet, solange keine Entscheidung gespeichert ist) -->
+  <section class="cookie-banner" id="cookie-banner" aria-labelledby="cookie-titel" hidden>
+    <div class="container">
+      <h2 id="cookie-titel" tabindex="-1">Cookies und lokale Speicherung</h2>
+      <p>Wir verwenden technisch notwendige Speicherung, damit die Website funktioniert. Mit deiner Einwilligung würden wir zusätzlich einen Analysedienst nutzen, um die Website zu verbessern. Deine Auswahl kannst du jederzeit über „Cookie-Einstellungen“ im Fußbereich ändern. Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>
+
+      <details class="cookie-details" id="cookie-details">
+        <summary>Einstellungen anpassen</summary>
+        <fieldset>
+          <legend>Kategorien</legend>
+          <label>
+            <input type="checkbox" checked disabled>
+            <span><strong>Notwendig:</strong> speichert deine Cookie-Auswahl. Immer aktiv.</span>
+          </label>
+          <label>
+            <input type="checkbox" id="cookie-analyse">
+            <span><strong>Analyse:</strong> anonyme Nutzungsstatistik (in diesem Studienprojekt wird kein Analysedienst geladen).</span>
+          </label>
+        </fieldset>
+        <button type="button" class="button button-secondary" id="cookie-speichern">Auswahl speichern</button>
+      </details>
+
+      <p class="cookie-actions">
+        <button type="button" class="button button-primary" id="cookie-alle">Alle akzeptieren</button>
+        <button type="button" class="button button-primary" id="cookie-notwendig">Nur notwendige</button>
+      </p>
+    </div>
+  </section>
+
+  <aside class="fiktiv-hinweis" aria-label="Hinweis zum Studienprojekt">
+    <p>Fiktiver Webshop (Studienprojekt). Es werden keine Bestellungen ausgeführt.</p>
+  </aside>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="assets/img/wortbildmarke.svg" alt="Fristwerk, zur Startseite" width="185" height="40">
+      </a>
+      <nav aria-label="Hauptnavigation">
+        <ul class="nav-list">
+          <li><a href="index.html">Start</a></li>
+          <li><a href="ueber-uns.html">Über uns</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inhalt" tabindex="-1">
+    <div class="container section seite">
+      <h1>Erklärung zur Barrierefreiheit</h1>
+      <!-- TODO: Stand-Datum eintragen. -->
+      <p class="platzhalter">[Stand: Datum folgt]</p>
+
+      <nav class="inhaltsverzeichnis" aria-labelledby="inhalt-titel">
+        <h2 id="inhalt-titel">Inhalt</h2>
+        <ol>
+          <li><a href="#einleitung">Einleitung</a></li>
+          <li><a href="#stand">Stand der Vereinbarkeit</a></li>
+          <li><a href="#nicht-barrierefrei">Nicht barrierefreie Inhalte</a></li>
+          <li><a href="#erstellung">Erstellung dieser Erklärung</a></li>
+          <li><a href="#feedback">Feedback und Kontakt</a></li>
+          <li><a href="#durchsetzung">Durchsetzungsverfahren</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="einleitung">1. Einleitung</h2>
+      <!-- TODO: Wer (Fristwerk FlexCo) erklärt für welche Website (Adresse der GitHub-Pages-Seite) und welchen Dienst (Webshop für Fristwerk Free/Pro, Dienstleistung im elektronischen Geschäftsverkehr B2C, § 2 BaFG).
+           Rechtslage kurz: Fristwerk ist mit 4 Mitarbeitenden ein Kleinstunternehmen (< 10 Beschäftigte und ≤ 2 Mio. € Umsatz/Bilanzsumme) und damit als Dienstleister vom BaFG ausgenommen (VO-Folie 32).
+           Die Erklärung erfolgt daher freiwillig; Aufbau angelehnt an § 4 WZG (VO-Folie 25) und § 14 BaFG (VO-Folie 33). -->
+      <p class="platzhalter">[Text folgt]</p>
+
+      <h2 id="stand">2. Stand der Vereinbarkeit</h2>
+      <!-- TODO: Maßstab nennen: WCAG 2.2 Stufe AA (strenger als die WCAG 2.1 AA bzw. EN 301 549, auf die WZG/BaFG verweisen).
+           Einstufen: vollständig / teilweise / nicht vereinbar (VO-Folie 25). Wenn Abschnitt 3 Punkte enthält, ehrlich „teilweise“. -->
+      <p class="platzhalter">[Text folgt]</p>
+
+      <h2 id="nicht-barrierefrei">3. Nicht barrierefreie Inhalte</h2>
+      <!-- TODO: Bekannte Einschränkungen auflisten, jeweils mit Grund und ggf. Alternative. Kandidaten aus den Tests vom 27.11.2026:
+           - Lizenztext der Schrift (licenses/…txt) nur auf Englisch (Originaltext der Lizenz, darf nicht übersetzt ersetzt werden).
+           - Audio-Player: Bedienelemente stammen vom Browser, Darstellung je nach Browser unterschiedlich; Textalternative vorhanden.
+           - Platzhalter-Abschnitte (falls bei Abgabe noch vorhanden).
+           - Sonst gefundene Punkte aus WAVE/NVDA ergänzen. Wenn nichts offen ist, das so schreiben. -->
+      <p class="platzhalter">[Text folgt]</p>
+
+      <h2 id="erstellung">4. Erstellung dieser Erklärung</h2>
+      <!-- TODO: Datum der Erstellung und Methode (VO-Folie 25: „Datum, Methode“). Selbstbewertung, keine externe Prüfung. Durchgeführte Tests:
+           automatisiert: axe-core (WCAG 2.0 bis 2.2 A/AA + Best Practices) und WAVE auf allen Seiten;
+           manuell: nur Tastatur (Tab-Reihenfolge, sichtbarer Fokus, Cookie-Banner, Formular), Zoom 200 %, Bildschirmbreite 320 px, Screenreader NVDA mit Chrome bzw. Edge (Versionen notieren).
+           Ggf. wann die Erklärung zuletzt überprüft wurde. -->
+      <p class="platzhalter">[Text folgt]</p>
+
+      <h2 id="feedback">5. Feedback und Kontakt</h2>
+      <!-- TODO: Feedback-Mechanismus (§ 4 Abs 3 WZG, VO-Folie 22): Wie können Nutzer:innen Barrieren melden? E-Mail hallo@fristwerk.example und Link auf das Kontaktformular (kontakt.html, Betreff wählen).
+           Bis wann antwortet Fristwerk? (Orientierung: WZG verlangt Reaktion innerhalb von 2 Monaten, VO-Folie 26.) -->
+      <p class="platzhalter">[Text folgt]</p>
+
+      <h2 id="durchsetzung">6. Durchsetzungsverfahren</h2>
+      <!-- TODO: Verweis auf Beschwerdeverfahren (VO-Folie 22). Für private Unternehmen ist nicht die FFG zuständig (die gilt nur für öffentliche Stellen nach WZG), sondern:
+           Marktüberwachung nach BaFG: Sozialministeriumservice (VO-Folie 35); bei Diskriminierung: Schlichtungsverfahren nach dem Bundes-Behindertengleichstellungsgesetz beim Sozialministeriumservice.
+           Zuständigkeit und Kontaktdaten vor Abgabe auf sozialministeriumservice.gv.at prüfen. -->
+      <p class="platzhalter">[Text folgt]</p>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <nav aria-label="Rechtliches">
+        <ul class="footer-list">
+          <li><a href="impressum.html">Impressum</a></li>
+          <li><a href="datenschutz.html">Datenschutz</a></li>
+          <li><a href="lizenzbedingungen.html">Lizenzbedingungen</a></li>
+          <li><a href="medien-lizenzen.html">Medien &amp; Lizenzen</a></li>
+          <li><a href="barrierefreiheit.html" aria-current="page">Barrierefreiheit</a></li>
+          <li><button type="button" class="link-button" id="cookie-einstellungen" hidden>Cookie-Einstellungen</button></li>
+        </ul>
+      </nav>
+      <p class="footer-note">© 2026 Fristwerk FlexCo (fiktiv) · Studienprojekt, TU Wien</p>
+    </div>
+  </footer>
+</body>
+</html>
