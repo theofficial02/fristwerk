@@ -603,6 +603,11 @@ audio:focus-within {
   max-width: 48rem;
 }
 
+/* Lange Adressen (E-Mail, URL) dürfen bei schmalen Bildschirmen umbrechen */
+.seite p a {
+  overflow-wrap: anywhere;
+}
+
 /* Seiten mit breiten Tabellen */
 .seite-breit > .tabelle-scroll {
   max-width: none;
