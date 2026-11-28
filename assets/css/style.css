@@ -688,15 +688,6 @@ audio:focus-within {
   margin-block: var(--space-xs);
 }
 
-/* Platzhalter für Texte, die noch geschrieben werden */
-.platzhalter {
-  padding: var(--space-s) var(--space-m);
-  border: 2px dashed var(--color-accent-text);
-  border-radius: var(--radius);
-  color: var(--color-accent-text);
-  font-style: italic;
-}
-
 /* ---------- Marken ---------- */
 .marke {
   margin: var(--space-m) 0;
